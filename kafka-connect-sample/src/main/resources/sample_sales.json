@@ -1,0 +1,23 @@
+{
+    "payload": {
+        "before": {
+            "sales_id": 10,
+            "sales_amount": 4303,
+            "sales_currency": "USD",
+            "sales_date": 18957,
+            "customer_email": "htrudgion9@xrea.com"
+        },
+        "after": {
+            "sales_id": 10,
+            "sales_amount": 999,
+            "sales_currency": "USD",
+            "sales_date": 18957,
+            "customer_email": "htrudgion9@xrea.com"
+        },
+        "source": {
+            "schema": "public",
+            "table": "mkt_sales"
+        },
+        "op": "d"
+    }
+}

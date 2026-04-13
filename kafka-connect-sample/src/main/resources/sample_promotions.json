@@ -1,0 +1,21 @@
+{
+    "payload": {
+        "before": {
+            "promotion_id": 5,
+            "promotion_name": "Multi-channelled empowering process improvement",
+            "promotion_discount_rate": 6,
+            "is_active": "true"
+        },
+        "after": {
+            "promotion_id": 5,
+            "promotion_name": "Multi-channelled empowering process improvement",
+            "promotion_discount_rate": 15,
+            "is_active": "true"
+        },
+        "source": {
+            "schema": "public",
+            "table": "mkt_promotions"
+        },
+        "op": "u"
+    }
+}
